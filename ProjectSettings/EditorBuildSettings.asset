@@ -18,5 +18,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Credits.unity
     guid: 248db989c7aedad4e9db093d9a0aeeb9
   m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 959dffc3029d76849b2d88271f8cb103, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 396921efe83ece049b849ea742e28048, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 1cf93252ad824014bb91efd870c0a1ed, type: 2}
   m_UseUCBPForAssetBundles: 0
