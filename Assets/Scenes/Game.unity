@@ -209,7 +209,11 @@ MonoBehaviour:
   order: 4
   title: 
   bodyLabel: {fileID: 528319186}
-  body: "Pero y si... M\xC1S FUERZA LEONA!!!!"
+  body: "El centro tuvo que dejar de ofrecer clases desde enero de 2017. Sufri\xF3
+    m\xE1s da\xF1os en su infraestructura a principios de 2018 y, lleg\xF3 a su cierre
+    definitivo en julio de 2019. A d\xEDa de hoy, seg\xFAn distintos medios de comunicaci\xF3n,
+    el centro ha sido reconstruido para ser usadp cp,p cemtrp de acogida de migrantes
+    y menores."
   contents: []
   onShown:
     m_PersistentCalls:
@@ -852,7 +856,10 @@ MonoBehaviour:
   order: 1
   title: 
   bodyLabel: {fileID: 528319186}
-  body: Fuerza Leona!!!!!!!!!!!!!!
+  body: "El CEIP Le\xF3n, es un colegio de ense\xF1anza primaria ubicado en la isla
+    de Gran Canaria, en el barrio de El Lasso. Pero, a lo largo de los a\xF1os de
+    vida de este centro, ha sufrido diversos da\xF1os por fen\xF3menos naturales,
+    tales como inundaciones."
   contents: []
   onShown:
     m_PersistentCalls:
